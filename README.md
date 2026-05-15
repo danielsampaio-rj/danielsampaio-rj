@@ -1,5 +1,5 @@
 # 👾 Daniel Sampaio
-**`Cientista de Dados`** **`Desenvolvedor Python`** **`Desenvolvedor de Inteligência Artifical`** **`Engenheiro de Dados`** **`Machine Learning`**
+**`Cientista de Dados`** **`Desenvolvedor Python`** **`Desenvolvedor de Inteligência Artifical`** **`Automação de Processos Manuais`** **`Machine Learning`**
 > Me chamo Daniel M. Sampaio, estudo programação em Python desde os meus 14 anos de idade, atualmente tenho 18 anos e trabalho como Aprendiz de Gestor em Tecnologia na empresa CIEDS e seu projeto Coletivo Aprendiz. Sou formando no curso Tecnólogo de Ciência de Dados na instituição Estácio de SÁ.
 
 <p align="left">

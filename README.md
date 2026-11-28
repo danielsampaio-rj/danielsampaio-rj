@@ -132,24 +132,3 @@
 <br>
 </br>
 
-### 📊 Estatísticas
-
-<p>
-  <!-- Painel de estatísticas -->
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=danielsampaio-rj&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_border=true"
-  />
-  <!-- Top linguagens + ícone Python abaixo -->
-  <span align="left">
-    <img 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=danielsampaio-rj&theme=tokyonight&layout=compact&langs_count=9&hide_border=true&locale=pt-br"
-    /><br/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="50" height="50"/>
-  </span>
-</p>

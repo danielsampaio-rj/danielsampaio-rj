@@ -1,6 +1,6 @@
 # 👾 Daniel Sampaio
 **`Banco de Dados`** **`Desenvolvedor Python`** **`Eng. Software`** **`Automação de Processos Manuais`** **`Desenvolvimento Back-End`**
-> Me chamo Daniel M. Sampaio, estudo programação em Python desde os meus 14 anos de idade, atualmente tenho 18 anos e trabalho como Assistente de Departamento Pessoal na ONG CIEDS. Sou formando no curso Tecnólogo em Análise e Desenvolvimento de Sistemas na instituição Unicesumar.
+> Me chamo Daniel M. Sampaio, estudo programação em Python desde os meus 14 anos de idade, atualmente tenho 18 anos e desenvolvo soluções para processos administrativos com IA integrada de ponta a ponta.
 
 <p align="left">
     </a> 
